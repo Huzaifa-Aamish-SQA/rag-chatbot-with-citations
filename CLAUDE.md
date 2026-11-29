@@ -4,7 +4,7 @@
 RAG chatbot that answers questions from uploaded PDFs with source citations (document name and page number). Public portfolio project on GitHub, shown to Upwork clients. Code quality, README and evaluation results matter.
 
 ## Owner
-Khalid Mehmood, AI Engineer. Working with Claude Code as the daily coding partner. Windows machine, repo at C:\Data\Projects\rag-chatbot-with-citations.
+Huzaifa Aamish, AI Engineer. Working with Claude Code as the daily coding partner. Windows machine, repo at C:\Data\Projects\rag-chatbot-with-citations.
 
 ## Stack (fixed, do not change without asking)
 - Backend: Python 3.13, FastAPI, direct OpenAI SDK (no LangChain)
@@ -57,7 +57,7 @@ Do this without being asked. A milestone is not complete until this is done.
   layer does the real refusing). Citation snippet is now the chunk sentence with the most keyword
   overlap with the question plus the answer, capped at 300 characters, instead of the first 200
   characters of the chunk.
-- Git identity fixed: all commits on main rewritten to Khalid Mehmood and force-pushed.
+- Git identity fixed: all commits on main rewritten to Huzaifa Aamish and force-pushed.
 - Done: M3 frontend (2026-09-28). Next.js 16 App Router, TypeScript, Tailwind 4 in frontend/.
   lib/api.ts is the typed client (XMLHttpRequest for upload progress, fetch otherwise, one ApiError type).
   Components: UploadDropzone (drag and drop, progress bar, processing state, page and chunk counts),
